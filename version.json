@@ -1,1 +1,1 @@
-{"versionCode": 66, "fromVersion": 65, "patch": "FlashSfM-v65-to-v66.patch", "patchSha256": "d860e4b61870f5a818642f65ed9a4b046ff3758db68b65a237e366d2ece6bba0", "apkSha256": "8e5d605c43e720c1c08e8fb2c73a0fcd49a58fbdffd42b7ac739c24946cb69b3"}
+{"versionCode": 66, "fromVersion": 64, "patch": "FlashSfM-v64-to-v66.patch", "patchSha256": "30cdfd927098b9cd25c2f9ab43363f6550a51176761dd14c3bd76ce5cf453f10", "apkSha256": "8e5d605c43e720c1c08e8fb2c73a0fcd49a58fbdffd42b7ac739c24946cb69b3"}
