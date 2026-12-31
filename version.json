@@ -1,1 +1,1 @@
-{"versionCode": 80, "fromVersion": 79, "patch": "FlashSfM-v79-to-v80.patch", "patchSha256": "7be6eabed398a7b15e41dbb505500898c5a23d9f543149bc036d6800cd97f6de", "apkSha256": "5ea92b5ef0f7b2d299aea397119701272c78df057066cd864b8f6d7296f15c41"}
+{"versionCode": 81, "fromVersion": 80, "patch": "FlashSfM-v80-to-v81.patch", "patchSha256": "395a2270af20581ee4654cc1b08172a9dca6c272a59b5918130b8b2627f628ef", "apkSha256": "0f3afd8d772b2de277a3eec82e13da8d9a27fa42d352600c2d4a0a55a586ca01"}
